@@ -136,6 +136,14 @@
     "type": "shx"
   },
   {
+    "file": "ehzdx.shx",
+    "name": [
+      "ehzdx"
+    ],
+    "type": "shx",
+    "encoding": "gbk"
+  },
+  {
     "file": "extfont.shx",
     "name": [
       "extfont"
@@ -311,6 +319,30 @@
     "file": "hgcadhz.shx",
     "name": [
       "hgcadhz"
+    ],
+    "type": "shx",
+    "encoding": "gbk"
+  },
+  {
+    "file": "hhztxt.shx",
+    "name": [
+      "hhztxt"
+    ],
+    "type": "shx",
+    "encoding": "gbk"
+  },
+  {
+    "file": "ht.shx",
+    "name": [
+      "ht"
+    ],
+    "type": "shx",
+    "encoding": "gbk"
+  },
+  {
+    "file": "hzfs.shx",
+    "name": [
+      "hzfs"
     ],
     "type": "shx",
     "encoding": "gbk"
@@ -530,6 +562,14 @@
       "romant"
     ],
     "type": "shx"
+  },
+  {
+    "file": "sbtxt.shx",
+    "name": [
+      "sbtxt"
+    ],
+    "type": "shx",
+    "encoding": "gbk"
   },
   {
     "file": "scriptc.shx",
