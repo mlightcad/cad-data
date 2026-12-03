@@ -356,6 +356,14 @@
     "encoding": "gbk"
   },
   {
+    "file": "hztxt1.shx",
+    "name": [
+      "hztxt1"
+    ],
+    "type": "shx",
+    "encoding": "gbk"
+  },
+  {
     "file": "hztxt2.shx",
     "name": [
       "hztxt2"
@@ -740,6 +748,13 @@
     "file": "txt.shx",
     "name": [
       "txt"
+    ],
+    "type": "shx"
+  },
+  {
+    "file": "txt1.shx",
+    "name": [
+      "txt1"
     ],
     "type": "shx"
   },
