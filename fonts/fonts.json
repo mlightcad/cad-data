@@ -507,7 +507,14 @@
       "ＭＳ ゴシック",
       "MSゴシック"
     ],
-    "type": "mesh"
+    "type": "mesh",
+    "sliced": {
+      "version": 1,
+      "id": "7e7b7983adc9",
+      "manifest": "msgothic/manifest.bin.gz",
+      "slices": "msgothic/s{nn}.ttf.gz",
+      "count": 45
+    }
   },
   {
     "file": "msyh.woff",
@@ -521,7 +528,14 @@
       "微软雅黑",
       "雅黑"
     ],
-    "type": "mesh"
+    "type": "mesh",
+    "sliced": {
+      "version": 1,
+      "id": "86102ec8acf3",
+      "manifest": "msyh/manifest.bin.gz",
+      "slices": "msyh/s{nn}.ttf.gz",
+      "count": 68
+    }
   },
   {
     "file": "noto-sans-kr.woff",
@@ -603,7 +617,14 @@
       "仿宋_GB2312",
       "华文仿宋"
     ],
-    "type": "mesh"
+    "type": "mesh",
+    "sliced": {
+      "version": 1,
+      "id": "a254ef98655e",
+      "manifest": "simfang/manifest.bin.gz",
+      "slices": "simfang/s{nn}.ttf.gz",
+      "count": 67
+    }
   },
   {
     "file": "simhei.woff",
@@ -611,7 +632,14 @@
       "simhei",
       "黑体"
     ],
-    "type": "mesh"
+    "type": "mesh",
+    "sliced": {
+      "version": 1,
+      "id": "6fd60f9d05a9",
+      "manifest": "simhei/manifest.bin.gz",
+      "slices": "simhei/s{nn}.ttf.gz",
+      "count": 56
+    }
   },
   {
     "file": "simkai.woff",
@@ -619,7 +647,14 @@
       "simkai",
       "楷体"
     ],
-    "type": "mesh"
+    "type": "mesh",
+    "sliced": {
+      "version": 1,
+      "id": "2fee35946111",
+      "manifest": "simkai/manifest.bin.gz",
+      "slices": "simkai/s{nn}.ttf.gz",
+      "count": 32
+    }
   },
   {
     "file": "simplex.shx",
@@ -643,7 +678,14 @@
       "中易宋体",
       "微软宋体"
     ],
-    "type": "mesh"
+    "type": "mesh",
+    "sliced": {
+      "version": 1,
+      "id": "61c4c4c9a611",
+      "manifest": "simsun/manifest.bin.gz",
+      "slices": "simsun/s{nn}.ttf.gz",
+      "count": 68
+    }
   },
   {
     "file": "SJQY.woff",
